@@ -71,6 +71,11 @@ color:white;
 text-align:center;
 
 }
+body{
+background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+background-size:cover;
+background-position:center;
+}
 @keyframes float{
 
 0%{
@@ -86,16 +91,4 @@ transform:translateY(0px);
 }
 
 }
-#bg-video{
 
-position:fixed;
-
-right:0;
-bottom:0;
-
-min-width:100%;
-min-height:100%;
-
-z-index:-1;
-
-}
