@@ -1,0 +1,101 @@
+*{
+cursor:pointer;
+}
+
+body{
+cursor:url("https://cur.cursors-4u.net/cursors/cur-13/cur1144.cur"),auto;
+}
+body{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+
+    background-image:url("https://images.unsplash.com/photo-1535223289827-42f1e9919769");
+
+    background-size:cover;
+
+    background-position:center;
+
+    overflow:hidden;
+}
+h1{
+    color : white;
+}
+
+.clock-container{
+    animation:float 3s infinite ease-in-out;
+    
+    background:rgba(255,255,255,0.1);
+
+    padding:30px;
+
+    border-radius:20px;
+    align-items: center;
+
+    backdrop-filter:blur(10px);
+
+    color:#b28585;
+
+    font-size:40px;
+
+    font-family:Arial;
+
+    box-shadow:
+0px 0px 20px rgb(11, 198, 11),
+0px 0px 40px #07a81f;
+
+}
+#date{
+
+font-size:40px;
+
+margin-top:10px;
+
+color:#0dd62b;
+
+}
+#greeting{
+color:cyan;
+margin-bottom:20px;
+}
+#weather{
+
+margin-top:20px;
+
+font-size:18px;
+
+color:white;
+
+text-align:center;
+
+}
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+#bg-video{
+
+position:fixed;
+
+right:0;
+bottom:0;
+
+min-width:100%;
+min-height:100%;
+
+z-index:-1;
+
+}
